@@ -50,18 +50,15 @@ The dashboard contains three pages:
 
 ### 1. Executive Overview
 Provides an overview of sales, profit, and quantity with category, region, and segment analysis.
-
-![Executive Overview](Executive%20Overview.png)
+![Executive Overview](Executive%20Overview.png.png)
 
 ### 2. Detailed Analysis
 Shows region-wise sales, category-wise sales and profit, and sub-category-wise profit analysis.
-
-![Detailed Analysis](Detailed%20Analysis.png)
+![Detailed Analysis](Detailed%20Analysis.png.png)
 
 ### 3. Interactive Analysis
 Includes Region, Category, and Segment filters with profitable and loss-making sub-category analysis.
-
-![Interactive Analysis](Interactive%20Analysis.png)
+![Interactive Analysis](Interactive%20Analysis.png.png)
 
 ## Project Files
 
